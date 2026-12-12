@@ -1,0 +1,75 @@
++--------------------------------------------------------------------------------------------------------+
+|   ~/github/karnaukhovGA69                                                             [ go / c++ ]     |
+|                                                                                                        |
++--------------------------------------------------------------------------------------------------------+
+|                                                                                                        |
+|                                                  |   ,:::,.....;;,..,;;i;.:,.....:i;...::;,;..,i,.     |
+|   $ trace --profile                              |   :::::....;::,.:s,,;.,i.,,,..:is,.:;.i;,..:;..     |
+|                                                  |   :::::,..:;.,,,:..i;.,r::,ii,.,;:,.X,...,,....     |
+|   > backend services and event processing        |   ::::::......;:.;:,:,i;sr,:,,.,,.,.Xr.Xii:....     |
+|                                                  |   :::::;:.....:,;s:..,: :;.;i..;; ..AA;i,,.,...     |
+|                                                  |   ::;:::;,.......,...;..,:..i,,:s:.:X: ,;.,,,,.     |
+|                                                  |   ::;:::;:...,i;,,...ii,.....,:Ai2,,. i2s.,.:;.     |
+|   +-----+      +--------+      +---------+       |   ::::;::;,..,,,i,..,.,,,,....,5is,..rXAs..,;;;     |
+|   | API | ---> | EVENTS | ---> | WORKERS |       |   :i:::::;:....,:...i;..,r;;..:3;....sM9;.;2;;;     |
+|   +-----+      +--------+      +---------+       |   :rr:;;;;;,.....;,.sA..:3;X,.;X,..i2SBs.:5Gi:;     |
+|                     |               |            |   ;;s:,,:;:......,,,Ah,:2A,2;....:MBS2;:iX;3A:,     |
+|                     v               v            |   ;::,,,,,,.....:..,3HiAHAi,....:35i,i2M2h3rr::     |
+|                 [ queue ]       [ store ]        |   ..::,:;,...:i,X;;ihMis2A;...:::;rX3HHMMMhh;::     |
+|                                                  |   ,.:::,;:..iA2;;iis5Hhrs:..,i235,2HMMMMH5As,::     |
+|                                                  |   ,.  .:::.,.... ..,XMGHh2srXXAA3irhh3225253Ar3     |
+|                                                  |   ,ri::i;i,iXr,:;:,::r5s2AA22AMHHM5i2MHMhM33hAr     |
+|   LANG  /  Go / C++                              |   ,XSX;AXirrhSMM2rrsssA2M32H5AHHHHG3sirX2sii.sX     |
+|   DATA  /  PostgreSQL / Redis                    |   .,5rshs.:;rsXiiAX;2522hSHHhHHMMHMh3AsAA,r2i;2     |
+|   BUS   /  Kafka / RabbitMQ                      |   :,,:XH2.,r225hGH2,X22X5M3hGHHGMXs5h3MG2ir55X5     |
+|   WORK  /  Yandex Pro intern                     |   ,,,.,s5i r3HHHGh5Xi22AXhGGGHHHAr23HhH5i2,hGi5     |
+|                                                  |   ,....,r3;:A5HH5AA322A22XHGGHGhXh22GG3222;sM;i     |
+|                                                  |   ,......:i.i55h2AAsAAsiXAAG#GMHHrsGM25MHAi,,:;     |
+|   $ ls ./projects                                |   ,:ssrii:...;XA25X,i:AAsXX5S9Gh5riXrri:,,,,,.,     |
+|                                                  |   ,:A23hM5sssiirXAAX,.;sAXri2MM2rsr;;;;;iiiirri     |
+|                                                      ,,A235ArXA522i.,;rs,.:i;ii;;;irirrrrrrrrrrrrr     |
++--------------------------------------------------------------------------------------------------------+
+|   ./payments    ./search-trends    ./plagiarism       avatar@github : ascii                            |
+|                                                                                                        |
++--------------------------------------------------------------------------------------------------------+
+
+Portrait, full character grid (66 x 38)
+
+iiriii;::::::,:sAr:::, .;si5A,,:;::::::::;.sX,:::.rAir ,A,;:: 2;::
+;;irrrr;::,::.;Xi;:::,A52AiA:.i3:::.,:::,s325;.::i.i,hsiA ;:.55.::
+irirrir;,:::.i3::s,:.XM:  ;s..s2 ,;r;..,:.;rh2 :.X2  XAX:,;,;A :::
+rrriirri,::,;5; i;.:.2: ;25;, i2 i.;A3A:,:.:;ri:,.Hi.::.,:i;,.::::
+iiiirrrr:::,i:,:: Xs...,sX;r.r;M232..i25i,,r5 Xs. h5 : i,;s;,;::::
+iiiiiriri:::,:::: As is2. 5; 3riX55;rs ,;,:,,:,::.2G, 2#sX3i,:::::
+irriiriisi,:::::: Xs 5A5.:;,.5:  X,. 25.,:,5;.:::.s#iAM2Xr;,::::::
+rrrrrrirrr:::::::::,:XrA :,:::::.A5.: hX : iM.,:: h#ii   .,:;;::::
+rrrrrrrrrri::::::,,,,,::,::.5: ::.i::,;3..X 2h :.AM,.. X2,;;;:;:::
+rrrrrrrrrrs::::::,5s;,:,::: 22i,::.:::,ii,53 SX :s.,,.5Sh.:;;,rX,:
+rrrrrrrrrrrr::::.2rsrrA :::,;s2;:::::::.i:iBiX9:,.:.,MH2r,:;:;sXr.
+rrirrrrrrrrr;::::;.:rX;,:::;..;:,i;:,:::: X#rrh,::,;H3;hh ;:,rrsXs
+rrrirrrrrrrri,:::,: 5i ::::A:,::,;A.A,::: AHi; :::,3XX9@i.: hXisss
+rr5irrrrrrrrs:::::::;,:,:: HA :;,,S,3A :: hBi ::,  .H@@M i:XSh:rrs
+rihA;rrrrrrrs;:::::::,Ai,:.MG :: 3Ss;G.,,;hX.:;  A5G@@S  :hG9S;rrr
+riXHAiirrrsrr::::::::,rr,,Xh9; r:HM5.B2 :: .:, sS@@@#X  2X A#9ris:
+rriXri:,,:isr,:::::::,,::.Ah92 s3#s,:3X.:::;:.h@@Bh; ,2A,GH :93;i:
+X:si,s::;:,:;:::::::.s:,; 5##3i39G5Xs, :::::,hB3i  ,3MH953SSs;X;is
+i.;r:i:;ssi,::::..,.:H.ir.5#SArHS39G::::::..:2si;rhSSSSSSSSG93:rii
+,:.sXrr,rrs;::, r5h:i# M;2MGSH,;hXi:,::. i2;:,.3SH#SGGHGGSM3B5irii
+;:,is:ri:sr;::;3ShSA:5.H;5H3##M;XX: ...rs5SS9h 5GHHGSSGG#h52A.:;,:
+i,:,,,,iiis;,,::,;:,, ,:; 5h#GB9M55AssXXMh55GA 2BSGGGHHHGH3HhM:rG5
+;; .,.,;riir,;,...,:::,::.2X##HGBGG3X25hsA32MhX:5Mh35552253h3#H GG
+:s3i.;r55;s;.Xh2X;    ;,.:. shHis323h3h33##S##SGr;#9###SH#GS9S9G.5
+;;h9S2i;ss33A:AS9M2H9#hrA22XsA35MS5AMGH52GSSSSG#S::AhH##SGM2rirMM
+:iM9G;;HSM:iA33H&@&9hr;5XA25h3MMG#GhHGSX3#GGGGGSS#Ms..:iAA i3   Hh
+,.iGS.XM52 :.;:i;ii;.r2GA;MhMG5h5#B##9MG9SGHGG##SGHh2A53HX A#23;;S
+;:  2iM##3,:rX2h33533ShH2 5h3355hS#SHhGSSSSS#SM3AA3GSGSBM 3s3AhX35
+srr;.:AGGS::.;H3MHGS999Sh;:333h2AMh33G#SSSSS#AsrM9#5MHG#2i3 SH#iGh
+;;;i;:.rM32 ,rhH9S####SG3h.AM3h32h99##SSSSS#3Ai33SSHGS#3rB; SMB:29
+,:,:::,:XMBs.:33G#GhHM523MhXhh353229SSSSSS#MAXHBXh#SS#hs 5S A9@;,h
+r::::::,.ih9i s32H#9#5h5hMMMh3hhMhXM9S#SSS9MAH9r2HS##3XS#53;.GMXsr
+::::,::::, 25,.5H5hG#Ah2M55hh2XrA33sG#99GS#SG# X9##GA2@M@#MA::::rs
+i;:::,..:;, ;;;,5G32A3hh3 25s25rr3h5A#S&BHhSB5;A#H32hHMAX::;ii;:;i
+;:iG3Mh5AXs;.. . XhMMMhh2:iX 2GM5XX3Ah9S&BG53Xh,sAAXi. ..:,,,::,..
+;:rhsM3hG#9G2rXr;. r3MHM53  .X53HHM2XsH#9&9Ms555Xi;:issXXXXXXAAAAX
+;:iM3hG9SH522MSGGGMX :rA3Mhs,. .AXXAXr;X2XXXXAsXXAAAAAAAAAAAAA2222
+;;:hhhM5A2XX3X555222ii,,::A5;:;i2i;sXXXrirsXXXAAAAXAAXAAAAAAAAAAAA
